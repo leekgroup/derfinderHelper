@@ -17,7 +17,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">derfinderHelper</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.49.3</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.49.4</span>
       </span>
     </div>
 
@@ -50,6 +50,11 @@
       <small>Source: <a href="https://github.com/leekgroup/derfinderHelper/blob/devel/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="page-header" data-toc-text="1.49.4" id="derfinderhelper-1494">derfinderHelper 1.49.4<a class="anchor" aria-label="anchor" href="#derfinderhelper-1494"></a></h2>
+<p>INTERNAL</p>
+<ul><li>Wrote each <code>roxygen2</code> import tag on its own line. <code>roxygen2</code> 8 ignores unindented continuation lines of a multi-line <code>@importMethodsFrom</code> tag, which had dropped <code>importMethodsFrom(IRanges, unlist)</code> from the <code>NAMESPACE</code> in version 1.49.3. Nothing broke because the package also imports all of <code>IRanges</code>, but this restores the <code>NAMESPACE</code> and prevents future losses.</li>
+</ul></div>
     <div class="section level2">
 <h2 class="page-header" data-toc-text="1.49.3" id="derfinderhelper-1493">derfinderHelper 1.49.3<a class="anchor" aria-label="anchor" href="#derfinderhelper-1493"></a></h2>
 <p>SIGNIFICANT USER-VISIBLE CHANGES</p>
